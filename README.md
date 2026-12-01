@@ -43,7 +43,6 @@ at the University of Sri Jayewardenepura, with hands-on
 experience in software engineering, full-stack development
 and user interface design.
 
-- BICT (Honours) in Software Technology
 - Exploring DevOps, Cloud Infrastructure and CI/CD
 - Interested in AI-integrated applications and automation
 - Passionate about UI/UX and graphic design
@@ -181,19 +180,5 @@ and user interface design.
 [Portfolio](https://akeelmohammad.github.io/Portfolio-Akeel/)
 |
 [Design Portfolio](https://akeelmohammad.github.io/akeel-mohammad-design-portfolio/)
-
-</div>
-
----
-
-<div align="center">
-
-### Design. Develop. Deploy.
-
-<sub>Dashboard powered by Python, GitHub GraphQL API, SVG and GitHub Actions.</sub>
-
-<br/>
-
-<sub>Statistics scheduled to refresh automatically every six hours.</sub>
 
 </div>
