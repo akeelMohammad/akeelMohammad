@@ -38,13 +38,12 @@
 
 ## About Me
 
-I'm a BICT (Honours) Software Technology undergraduate 
-at the University of Sri Jayewardenepura, with hands-on 
-experience in software engineering, full-stack development 
+I'm a BICT (Honours) Software Technology undergraduate
+at the University of Sri Jayewardenepura, with hands-on
+experience in software engineering, full-stack development
 and user interface design.
 
 - BICT (Honours) in Software Technology
-- Former Software Engineering Intern (R&D) at Axperia Information Systems
 - Exploring DevOps, Cloud Infrastructure and CI/CD
 - Interested in AI-integrated applications and automation
 - Passionate about UI/UX and graphic design
@@ -83,8 +82,8 @@ and user interface design.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="45" alt="CSS3" title="CSS3"/>
 &nbsp;
 <img src="https://cdn.simpleicons.org/expo/FFFFFF" height="45" alt="Expo" title="Expo"/>
-&nbsp;
-<img src="https://cdn.simpleicons.org/react/61DAFB" height="45" alt="React Native" title="React Native"/>
+
+**React | Next.js | React Native | Expo Router**
 
 ### Backend & Database
 
@@ -143,128 +142,6 @@ and user interface design.
 **Wireframing | Prototyping | Design Systems | UX Research**
 
 </div>
-
----
-
-## Featured Projects
-
-### Keeper — Digital Warranty Vault
-
-A cross-platform mobile application designed to simplify 
-product warranty and document management.
-
-- Document scanning and AI-powered data extraction.
-- Digital warranty tracking.
-- Developed from initial design through Android release.
-
-**Technologies**
-
-<img src="https://skillicons.dev/icons?i=react,ts,supabase&theme=dark" height="35"/>
-
-React Native, TypeScript, Expo Router, Supabase, 
-Google ML Kit, Gemini API.
-
----
-
-### Coco Care — AI-Powered Agricultural Platform
-
-An intelligent agricultural platform supporting coconut 
-farmers through AI-driven assistance.
-
-- Retrieval-Augmented Generation (RAG).
-- Vector-based similarity search.
-- AI model and external API integration.
-- Automated backend testing.
-
-**Technologies**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,ts,postgres,jest&theme=dark" height="35"/>
-
-Node.js, Express, TypeScript, PostgreSQL, pgvector,
-Gemini API, Groq API, Jest, Supertest.
-
----
-
-### NeuroTap — CI/CD Learning Project
-
-A reaction-based web game developed to demonstrate 
-automated software development and deployment workflows.
-
-- Automated linting, testing and production builds.
-- GitHub Actions CI/CD pipeline.
-- Automated GitHub Pages deployment.
-- Git-based development workflow.
-
-**Technologies**
-
-<img src="https://skillicons.dev/icons?i=react,ts,vite,vitest,githubactions&theme=dark" height="35"/>
-
-React, TypeScript, Vite, Vitest, GitHub Actions.
-
----
-
-### Linux Server Health Monitor
-
-A lightweight Linux monitoring utility for tracking 
-system resources and server health.
-
-- CPU, RAM and disk monitoring.
-- Configurable health thresholds.
-- Automated health classification.
-- Persistent logging.
-
-**Technologies**
-
-<img src="https://skillicons.dev/icons?i=linux,bash&theme=dark" height="35"/>
-
-Linux, Bash, Shell Scripting.
-
----
-
-### GitHub Bento Dashboard
-
-A custom, self-updating GitHub developer dashboard.
-
-- GitHub GraphQL API integration.
-- Automated statistics processing.
-- Custom SVG data visualization.
-- Dynamic contribution heatmap.
-- Scheduled updates through GitHub Actions.
-
-**Technologies**
-
-<img src="https://skillicons.dev/icons?i=python,graphql,svg,githubactions&theme=dark" height="35"/>
-
-[View Repository](https://github.com/akeelMohammad/akeelMohammad)
-
----
-
-### Graphic Design Portfolio
-
-A curated collection of my creative and visual design work.
-
-- Brand and promotional designs.
-- Social media graphics.
-- YouTube thumbnails.
-- Digital artwork.
-- Advertising and marketing visuals.
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=figma,ps&theme=dark" height="35"/>
-
-[Explore Design Portfolio](https://akeelmohammad.github.io/akeel-mohammad-design-portfolio/)
-
----
-
-## Certifications
-
-| Institution | Certification |
-| :--- | :--- |
-| University of Moratuwa | Web Design for Beginners |
-| University of Moratuwa | Front-End Web Development |
-| The Linux Foundation | Introduction to Linux |
-| The Linux Foundation | Introduction to GitOps |
 
 ---
 
