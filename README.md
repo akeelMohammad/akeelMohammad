@@ -7,27 +7,6 @@
 
 `Design. Develop. Deploy.`
 
-<a href="https://linkedin.com/in/akeel-mohammad-li">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/akeelMohammad">
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="36" height="36" alt="GitHub"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://behance.net/akeelmohammad1">
-  <img src="https://cdn.simpleicons.org/behance/1769FF" width="36" height="36" alt="Behance"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://akeelmohammad.github.io/Portfolio-Akeel/">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chrome/chrome-original.svg" width="36" height="36" alt="Personal Portfolio"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://akeelmohammad.github.io/akeel-mohammad-design-portfolio/">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="36" height="36" alt="Design Portfolio"/>
-</a>
-
-<br/>
 <br/>
 
 <img src="./assets/dashboard.svg" width="100%" alt="GitHub Developer Dashboard"/>
@@ -148,37 +127,14 @@ and user interface design.
 
 <div align="center">
 
-<a href="https://linkedin.com/in/akeel-mohammad-li">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="42" height="42" alt="LinkedIn"/>
-</a>
+<a href="https://linkedin.com/in/akeel-mohammad-li"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="42" height="42" alt="LinkedIn" title="LinkedIn"/></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/akeelMohammad">
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" height="42" alt="GitHub"/>
-</a>
+<a href="https://github.com/akeelMohammad"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" height="42" alt="GitHub" title="GitHub"/></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://behance.net/akeelmohammad1">
-  <img src="https://cdn.simpleicons.org/behance/1769FF" width="42" height="42" alt="Behance"/>
-</a>
+<a href="https://behance.net/akeelmohammad1"><img src="https://cdn.simpleicons.org/behance/1769FF" width="42" height="42" alt="Behance" title="Behance"/></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://akeelmohammad.github.io/Portfolio-Akeel/">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chrome/chrome-original.svg" width="42" height="42" alt="Personal Portfolio"/>
-</a>
+<a href="https://akeelmohammad.github.io/Portfolio-Akeel/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chrome/chrome-original.svg" width="42" height="42" alt="Personal Portfolio" title="Personal Portfolio"/></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://akeelmohammad.github.io/akeel-mohammad-design-portfolio/">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="42" height="42" alt="Design Portfolio"/>
-</a>
-
-<br/>
-<br/>
-
-[LinkedIn](https://linkedin.com/in/akeel-mohammad-li)
-|
-[GitHub](https://github.com/akeelMohammad)
-|
-[Behance](https://behance.net/akeelmohammad1)
-|
-[Portfolio](https://akeelmohammad.github.io/Portfolio-Akeel/)
-|
-[Design Portfolio](https://akeelmohammad.github.io/akeel-mohammad-design-portfolio/)
+<a href="https://akeelmohammad.github.io/akeel-mohammad-design-portfolio/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="42" height="42" alt="Design Portfolio" title="Design Portfolio"/></a>
 
 </div>
