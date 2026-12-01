@@ -3178,14 +3178,6 @@
         </rect>
         
 
-        <rect x="704.2075471698113" y="383.37735849056605"
-              width="9.79245283018868" height="9.79245283018868"
-              rx="2" fill="#17365B">
-            <title>0 contributions
-                   - 2026-12-02</title>
-        </rect>
-        
-
     <text x="40" y="475"
           font-family="Arial, Helvetica, sans-serif"
           font-size="11" font-weight="600"
@@ -3384,7 +3376,7 @@
           font-family="Arial, Helvetica, sans-serif"
           font-size="11" font-weight="500"
           fill="#CBD5E1" text-anchor="middle">
-        4 repos / 44.4%
+        4 repos / 40.0%
     </text>
     
 
@@ -3404,7 +3396,7 @@
           font-family="Arial, Helvetica, sans-serif"
           font-size="11" font-weight="500"
           fill="#CBD5E1" text-anchor="middle">
-        3 repos / 33.3%
+        3 repos / 30.0%
     </text>
     
 
@@ -3424,7 +3416,7 @@
           font-family="Arial, Helvetica, sans-serif"
           font-size="11" font-weight="500"
           fill="#CBD5E1" text-anchor="middle">
-        1 repos / 11.1%
+        1 repos / 10.0%
     </text>
     
 
@@ -3436,7 +3428,7 @@
           font-family="Arial, Helvetica, sans-serif"
           font-size="14" font-weight="700"
           fill="#FFFFFF" text-anchor="middle">
-        Java
+        Python
     </text>
     
 
@@ -3444,7 +3436,7 @@
           font-family="Arial, Helvetica, sans-serif"
           font-size="11" font-weight="500"
           fill="#CBD5E1" text-anchor="middle">
-        1 repos / 11.1%
+        1 repos / 10.0%
     </text>
     
 

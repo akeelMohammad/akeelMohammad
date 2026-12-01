@@ -16,25 +16,31 @@
     {
       "name": "TypeScript",
       "repositories": 4,
-      "percentage": 44.4,
+      "percentage": 40.0,
       "color": "#3178c6"
     },
     {
       "name": "Shell",
       "repositories": 3,
-      "percentage": 33.3,
+      "percentage": 30.0,
       "color": "#89e051"
     },
     {
       "name": "HTML",
       "repositories": 1,
-      "percentage": 11.1,
+      "percentage": 10.0,
       "color": "#e34c26"
+    },
+    {
+      "name": "Python",
+      "repositories": 1,
+      "percentage": 10.0,
+      "color": "#3572A5"
     },
     {
       "name": "Java",
       "repositories": 1,
-      "percentage": 11.1,
+      "percentage": 10.0,
       "color": "#b07219"
     }
   ],
@@ -2450,15 +2456,9 @@
           "weekday": 2,
           "contributionCount": 0,
           "color": "#ebedf0"
-        },
-        {
-          "date": "2026-12-02",
-          "weekday": 3,
-          "contributionCount": 0,
-          "color": "#ebedf0"
         }
       ]
     }
   ],
-  "last_updated": "2026-12-01T19:26:02.271787+00:00"
+  "last_updated": "2026-12-01T19:37:57.987595+00:00"
 }
